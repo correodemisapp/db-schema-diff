@@ -1,0 +1,42 @@
+{
+    "name":  "db-schema-diff",
+    "version":  "1.0.0",
+    "description":  "Herramienta automática de comparación de esquemas SQL Server",
+    "main":  "main.js",
+    "scripts":  {
+                    "test":  "echo \"Error: no test specified\" \u0026\u0026 exit 1",
+                    "start":  "electron .",
+                    "build-exe":  "electron-builder --dir"
+                },
+    "keywords":  [
+
+                 ],
+    "author":  "",
+    "license":  "ISC",
+    "type":  "commonjs",
+    "dependencies":  {
+                         "cors":  "^2.8.6",
+                         "express":  "^5.2.1",
+                         "mssql":  "^12.6.0"
+                     },
+    "devDependencies":  {
+                            "electron":  "^42.5.0",
+                            "electron-builder":  "^26.15.3",
+                            "electron-packager":  "^17.1.2"
+                        },
+    "build":  {
+                  "appId":  "com.tuusuario.dbdiff",
+                  "productName":  "SQLServerDiffTool",
+                  "files":  [
+                                "main.js",
+                                "index.js",
+                                "frontend/dist/**/*"
+                            ],
+                  "win":  {
+                              "target":  "portable"
+                          },
+                  "directories":  {
+                                      "output":  "C:\\Users\\Sonda\\Desktop\\SQLServerApp"
+                                  }
+              }
+}

@@ -1,0 +1,32 @@
+{
+    "name":  "db-schema-diff",
+    "version":  "1.0.0",
+    "main":  "main.js",
+    "scripts":  {
+                    "start":  "electron .",
+                    "build-exe":  "electron-builder --win portable",
+                    "build":  "vite build"
+                },
+    "dependencies":  {
+                         "cors":  "^2.8.5",
+                         "express":  "^4.19.2",
+                         "mssql":  "^11.0.1"
+                     },
+    "devDependencies":  {
+                            "electron":  "^30.0.0",
+                            "electron-builder":  "^24.13.3"
+                        },
+    "build":  {
+                  "appId":  "com.tuusuario.dbdiff",
+                  "productName":  "SQLServerDiffTool",
+                  "files":  [
+                                "main.js",
+                                "index.js",
+                                "frontend/dist/**/*",
+                                "node_modules/**/*"
+                            ],
+                  "win":  {
+                              "target":  "portable"
+                          }
+              }
+}
